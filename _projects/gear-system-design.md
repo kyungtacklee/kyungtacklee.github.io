@@ -1,29 +1,44 @@
 ---
 layout: page
+topic: design
+summary: Optimizing worm gear tooth profiles to reduce peak contact loads in electric power steering systems.
+methods: Contact analysis · Finite element analysis · Durability testing
+papers:
+  - label: KSAE 2022
+    key: ktlee2022sGearKSAE
+  - label: KSAE 2020
+    key: ktlee2020systemKSAE
+recognition: HL Mando Global R&D Tech Congress Grand Prize
 title: Gear System Design
 description: Gear design, durability analysis, and engineering-tool development for automotive actuation systems.
-img:
-importance: 4
+img: /assets/img/projects/gear-system-design/plastic-worm-gear/load-capacity-chart.jpg
+importance: 10
 project_stage: "Selected Prior Work"
 ---
 
-## Gear System Design
+**Organization** — HL Mando
 
-**Organization:** HL Mando<br>
-**Period:** 2015–2019
+**Period** — 2015–2019, with subsequent related publications
 
-Before moving into vehicle control, I worked on gear systems for Electric Power Steering, Steer-by-Wire, Shift-by-Wire, and electric-drive applications. The work combined gear geometry, material and tolerance design, contact and durability analysis, and system-level requirements such as efficiency, NVH, packaging, and manufacturability.
+## Overview
 
-I also helped establish C-EPS gear-design standards and developed an in-house engineering program so recurring design and verification calculations could be performed consistently. That work received the Best Excellence Project award at HL Mando in 2018.
+Gear design, durability analysis, and engineering-tool development for Electric Power Steering, Steer-by-Wire, Shift-by-Wire, and electric-drive applications.
 
-**Key areas:** Gear design, durability, contact analysis, design standards, engineering software
+## My Contribution
 
-## Representative Work
+- Designed gear geometry, materials, and tolerances with attention to durability, efficiency, NVH, packaging, and manufacturability.
+- Analyzed tooth deformation, contact loads, and stress concentration in plastic worm gears.
+- Used evolutionary-strategy optimization to modify the tooth profile and reduce peak contact loads.
+- Helped establish C-EPS gear-design standards and developed an in-house design program.
 
-### Gear Design Optimization Based on Tooth Deformation
+## Analysis & Validation
 
-_Details and media to be added._
+Related work compared tooth-modification predictions with finite element analysis and evaluated the design through durability tests. High-torque C-EPS development also included S–N-curve-based durability and gear-temperature modeling.
 
-### Plastic Worm Gear and Temperature Model
+## Publications & Recognition
 
-_Details and media to be added._
+- [Optimization of Worm Gear Profile Based on Tooth Deformation Analysis](/publications/#ktlee2022sGearKSAE), KSAE, 2022.
+- [System Optimization based on Functional Requirements by System Engineering Methodology](/publications/#ktlee2020systemKSAE), KSAE, 2020. Related work on C-EPS durability requirements and system optimization.
+- **Grand Prize — Global R&D Tech Congress**, HL Mando, 2017, for worm-gear development and optimization based on tooth deformation.
+- **Best Excellence Project**, HL Mando, 2018, for C-EPS design standards and an in-house design program.
+- **Excellence Award — R&D Core Technology**, HL Mando, 2020, for high-torque C-EPS reduction-gear development.

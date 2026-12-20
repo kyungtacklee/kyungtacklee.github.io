@@ -1,31 +1,31 @@
 ---
 layout: page
-title: Supervisory Vehicle Control
-description: Integrated chassis control for path tracking and vehicle stability.
+topic: control
+summary: Translating planned trajectories into coordinated steering, braking, and suspension actions for accurate path tracking and vehicle stability.
+methods: E2E motion execution · MPPI · State estimation
+title: Supervisory Chassis Control for Autonomous Driving
+description: How can a vehicle follow a planned trajectory when grip, speed, or actuator limits change?
 img:
-importance: 2
+importance: 6
 project_stage: "Ongoing Projects"
 ---
 
-## Supervisory Vehicle Control
+**Role** — Technical lead and project owner · HL Mando · Ongoing
 
-**Role:** Technical lead and project owner<br>
-**Organization:** HL Mando
+## Overview
 
-I am developing an optimal control architecture that coordinates steering, braking, and suspension while jointly considering tracking error and vehicle stability metrics.
+My research focuses on motion execution for end-to-end (E2E) autonomous driving. Given a planned trajectory, I study how to coordinate chassis actuators when tracking the path and maintaining stability place competing demands on the vehicle.
 
-The work includes sampling-based moving horizon estimation (MHE) for longitudinal and lateral velocity estimation, evaluated using recorded vehicle data. An MPPI-based control architecture is designed to jointly address path tracking and vehicle stabilization.
+## Trajectory Tracking & Stability
 
-I developed a software-in-the-loop simulation environment using MATLAB/Simulink, CarSim, and CARLA, together with an NVIDIA Jetson AGX-based rapid control prototyping environment for state-estimation and control-module integration. The control architecture remains under development; the estimation evaluation and integration environments represent the current scope of this work.
+I designed a model predictive path integral (MPPI) control architecture to coordinate steering, braking, and suspension. My doctoral research at Seoul National University examines how predicted vehicle motion can inform steering and acceleration commands as the vehicle approaches its stability limits.
 
-**Key areas:** Integrated chassis control, trajectory tracking, vehicle stability, MPPI, moving horizon estimation, simulation and real-time integration
+## State Estimation & Validation
 
-## Representative Work
+I developed a sampling-based moving horizon estimator (MHE) for longitudinal and lateral velocity and evaluated it on recorded vehicle data.
 
-### Vehicle State Estimation
+For controller development, I built a software-in-the-loop environment using MATLAB/Simulink, CarSim, and CARLA. An NVIDIA Jetson AGX platform supports real-time integration of the estimator and controller.
 
-_Details and media to be added._
+## Future Research — Rear-Wheel Steering
 
-### Integrated Chassis Control for Path Tracking and Vehicle Stability
-
-_Details and media to be added._
+A future research question is how rear-wheel steering (RWS) can help an autonomous vehicle follow a planned path while managing yaw response and sideslip.

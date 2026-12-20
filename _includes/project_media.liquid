@@ -1,0 +1,28 @@
+{% if include.detail and include.project.detail_img %}
+  <img src="{{ include.project.detail_img | relative_url }}" alt="{{ include.project.detail_alt }}">
+{% elsif include.project.video %}
+  <video
+    controls
+    playsinline
+    muted
+    preload="none"
+    poster="{{ include.project.poster | relative_url }}"
+    aria-label="{{ include.project.media_label | default: include.project.title }}"
+  >
+    <source src="{{ include.project.video | relative_url }}" type="video/mp4">
+    <a href="{{ include.project.video | relative_url }}">Watch {{ include.project.media_label | default: include.project.title }}</a>
+  </video>
+{% elsif include.project.img %}
+  <img src="{{ include.project.img | relative_url }}" alt="{{ include.project.media_alt | default: include.project.title }}" loading="lazy">
+{% endif %}
+{% if include.detail and include.project.detail_img %}
+  {% if include.project.detail_caption %}
+    <p class="media-caption">
+      <small>{{ include.project.detail_caption }}</small>
+    </p>
+  {% endif %}
+{% elsif include.project.media_caption %}
+  <p class="media-caption">
+    <small>{{ include.project.media_caption }}</small>
+  </p>
+{% endif %}

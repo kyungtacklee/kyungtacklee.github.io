@@ -12,7 +12,7 @@ horizontal: true
 <!-- pages/projects.md -->
 <div class="projects">
 {% for stage in page.display_stages %}
-  {% assign stage_projects = site.projects | where: "project_stage", stage %}
+  {% assign stage_projects = site.projects | where_exp: 'project', 'project.list_exclude != true' | where: "project_stage", stage %}
   {% if stage_projects.size > 0 %}
     <h2 class="category">{{ stage }}</h2>
     {% assign sorted_projects = stage_projects | sort: "importance" %}

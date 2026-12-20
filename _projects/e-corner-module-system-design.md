@@ -2,29 +2,32 @@
 layout: page
 title: E-Corner Module System Design
 description: System design and interface development for integrated electric corner modules.
-img:
-importance: 5
+img: /assets/img/projects/e-corner-module-system-design/multibody-simulation-and-design/e-corner-module.png
+importance: 9
+topic: design
+summary: Integrating propulsion, steering, braking, and suspension into a single wheel module.
+methods: Mechanical packaging · Interface design · Multibody dynamics
 project_stage: "Selected Prior Work"
 ---
 
-## E-Corner Module System Design
+**Role** — System design and multibody dynamics analysis · HL Mando
 
-**Role:** System design and analysis<br>
-**Organization:** HL Mando<br>
-**Period:** 2019–2020
+**Period** — 2019–2020
 
-I worked on the system design of an E-Corner module that brings propulsion, steering, braking, and suspension functions together at the wheel. The work required coordinating mechanical packaging with electrical and control interfaces, while keeping the module useful for four-wheel independent steering and driving concepts.
+## Overview
 
-This project connects my earlier mechanical-system background with later work in 4WISD vehicle control. Related wheel-module inventions progressed to registered Korean patents, with additional electric-drive and suspension inventions documented in the patent portfolio.
+System design for an E-Corner module combining propulsion, steering, braking, and suspension at the wheel.
 
-**Key areas:** E-Corner, wheel modules, system architecture, interface design, 4WISD
+## My Contribution
 
-## Representative Work
+- Worked on mechanical packaging and module-level system design.
+- Coordinated electrical and control interfaces across wheel-module functions.
+- Performed multibody dynamics analysis to support the module design.
 
-### E-Corner Module Multibody Simulation and Design
+## Engineering Outcome
 
-_Details and media to be added._
+The work connects mechanical system design with four-wheel independent steering and driving concepts. Related wheel-module inventions are included in the [patent portfolio](/publications/patents/).
 
-### Demonstration
+## Related Research
 
-_Details and media to be added._
+[Four-Wheel Independent Steering and Driving](/projects/four-wheel-independent-control/) studies path tracking using adaptive-weight optimal control.

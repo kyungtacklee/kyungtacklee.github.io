@@ -1,14 +1,24 @@
-<div class="d-flex flex-wrap mb-4" role="navigation" aria-label="Publication sections">
-  <a
-    class="btn btn-sm mr-2 mb-2 {% if page.publication_section == 'papers' %}btn-primary{% else %}btn-outline-primary{% endif %}"
-    href="{{ '/publications/' | relative_url }}"
-  >
-    Journal Articles &amp; Conference Proceedings
-  </a>
-  <a
-    class="btn btn-sm mb-2 {% if page.publication_section == 'patents' %}btn-primary{% else %}btn-outline-primary{% endif %}"
-    href="{{ '/publications/patents/' | relative_url }}"
-  >
-    Patents
-  </a>
+<div class="publication-tabs" role="tablist" aria-label="Publication type" data-default="{{ page.publication_section | default: 'papers' }}" hidden>
+  <button id="papers-tab" type="button" role="tab" aria-controls="papers">Papers</button>
+  <button id="patents-tab" type="button" role="tab" aria-controls="patents">Patents</button>
 </div>
+{% if page.publication_section %}{% include bib_search.liquid %}{% endif %}
+<div id="papers" class="publications" role="tabpanel" aria-labelledby="papers-tab" tabindex="0">
+  {% bibliography %}
+</div>
+<div id="patents" class="publications" role="tabpanel" aria-labelledby="patents-tab" tabindex="0">
+  <h2 class="bibliography">Registered Patents</h2>
+  <ol class="bibliography">
+    {% for patent in site.data.patents.registered %}
+      <li>{% include patent_entry.liquid patent=patent status="Registered" %}</li>
+    {% endfor %}
+  </ol>
+
+  <h2 class="bibliography">Patent Applications</h2>
+  <ol class="bibliography">
+    {% for patent in site.data.patents.applications %}
+      <li>{% include patent_entry.liquid patent=patent status="Application" %}</li>
+    {% endfor %}
+  </ol>
+</div>
+<script defer src="{{ '/assets/js/publication-tabs.js' | relative_url }}"></script>

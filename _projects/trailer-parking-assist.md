@@ -1,31 +1,32 @@
 ---
 layout: page
+topic: planning
+summary: Planning and tracking forward and reverse parking maneuvers while limiting the risk of jackknifing.
+methods: Hybrid A* · Learning from MPPI trajectories
 title: Trailer Parking Assist
 description: Multi-stage planning and control for parking a vehicle-trailer combination.
 img:
-importance: 1
+video: /assets/video/projects/parking.mp4
+poster: /assets/video/projects/parking.jpg
+importance: 5
 project_stage: "Ongoing Projects"
 ---
 
-## Trailer Parking Assist
+**Role** — Technical lead and project owner · HL Mando · Ongoing
 
-**Role:** Technical lead and project owner<br>
-**Organization:** HL Mando
+## Overview
 
-I developed path planning and tracking control for forward and reverse parking maneuvers of a vehicle-trailer combination.
+Constrained path planning and tracking control for forward and reverse parking of a vehicle-trailer combination, with attention to jackknife risk.
 
-The controller uses sampling-based optimal control with constraints to address jackknife risk during parking maneuvers. The work combines path planning with tracking control for the coupled vehicle-trailer motion.
+## My Contribution
 
-Development includes real-time implementation, tuning, and vehicle evaluation using MATLAB/Simulink and dSPACE MicroAutoBox II. The project remains in development.
+- Developed planning constraints for the coupled vehicle-trailer motion.
+- Improved the Hybrid A\* heuristic through learning.
+- Trained a direct path generator using MPPI expert trajectories.
+- Implemented sampling-based optimal tracking control.
 
-**Key areas:** Vehicle-trailer control, forward and reverse tracking, sampling-based optimal control, jackknife-risk constraints, vehicle evaluation
+## Implementation & Validation
 
-## Representative Work
+Development uses MATLAB/Simulink and dSPACE MicroAutoBox II. The preview shows a planning simulation.
 
-### Path Planning
-
-_Details and media to be added._
-
-### Tracking Control
-
-_Details and media to be added._
+The planner and tracking controller are under development.

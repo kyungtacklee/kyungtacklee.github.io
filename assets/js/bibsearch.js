@@ -52,6 +52,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   const updateInputField = () => {
     const hashValue = decodeURIComponent(window.location.hash.substring(1)); // Remove the '#' character
+    if (document.getElementById(hashValue)) return;
     document.getElementById("bibsearch").value = hashValue;
     filterItems(hashValue);
   };

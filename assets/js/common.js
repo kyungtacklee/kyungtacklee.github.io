@@ -1,19 +1,12 @@
 $(document).ready(function () {
-  // add toggle functionality to abstract, award and bibtex buttons
-  $("a.abstract").click(function () {
-    $(this).parent().parent().find(".abstract.hidden").toggleClass("open");
-    $(this).parent().parent().find(".award.hidden.open").toggleClass("open");
-    $(this).parent().parent().find(".bibtex.hidden.open").toggleClass("open");
-  });
-  $("a.award").click(function () {
-    $(this).parent().parent().find(".abstract.hidden.open").toggleClass("open");
-    $(this).parent().parent().find(".award.hidden").toggleClass("open");
-    $(this).parent().parent().find(".bibtex.hidden.open").toggleClass("open");
-  });
-  $("a.bibtex").click(function () {
-    $(this).parent().parent().find(".abstract.hidden.open").toggleClass("open");
-    $(this).parent().parent().find(".award.hidden.open").toggleClass("open");
-    $(this).parent().parent().find(".bibtex.hidden").toggleClass("open");
+  $(".paper-entry .links button[aria-controls]").on("click", function () {
+    const entry = this.closest(".paper-entry");
+    const open = this.getAttribute("aria-expanded") !== "true";
+    entry.querySelectorAll("button[aria-controls]").forEach((button) => {
+      const active = button === this && open;
+      button.setAttribute("aria-expanded", String(active));
+      document.getElementById(button.getAttribute("aria-controls")).classList.toggle("open", active);
+    });
   });
   $("a").removeClass("waves-effect waves-light");
 

@@ -8,14 +8,39 @@ layout: default
   </style>
 {% endif %}
 
-<div class="post">
+<div class="post{% if page.collection == 'projects' %} project-page{% endif %}">
+  {% if page.collection == 'projects' -%}
+    <a class="back-projects" href="{{ '/' | relative_url }}#project">← All projects</a>
+  {%- endif %}
   <header class="post-header">
     <h1 class="post-title">{{ page.title }}</h1>
     <p class="post-description">{{ page.description }}</p>
   </header>
 
   <article>
-    {{ content }}
+    {% if page.collection == 'projects' %}
+      {% assign sections = content | split: '<h2' %}
+      <div class="project-lead">
+        {% if page.video or page.img %}
+          <div class="project-media">{% include project_media.liquid project=page detail=true %}</div>
+        {% endif %}
+        <div class="project-context">
+          {{ sections.first }}
+          {% if sections.size > 1 -%}
+            {{- '<h2' -}}
+            {{- sections[1] -}}
+          {%- endif %}
+        </div>
+      </div>
+      {% for section in sections offset: 2 %}
+        <section class="project-block">
+          {{ '<h2' -}}
+          {{- section }}
+        </section>
+      {% endfor %}
+    {% else %}
+      {{ content }}
+    {% endif %}
   </article>
 
   {% if page.related_publications %}
