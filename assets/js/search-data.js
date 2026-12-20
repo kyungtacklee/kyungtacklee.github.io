@@ -18,7 +18,7 @@ ninja.data = [{
           },
         },{id: "nav-publications",
           title: "Publications",
-          description: "Journal articles and conference proceedings",
+          description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
@@ -64,29 +64,39 @@ ninja.data = [{
           section: "News",},{id: "news-received-a-company-special-recognition-award-for-smart-hitching-assist-development-and-customer-demonstration",
           title: 'Received a Company Special Recognition Award for Smart Hitching Assist development and customer...',
           description: "",
-          section: "News",},{id: "projects-e-corner-module-system-design",
+          section: "News",},{id: "projects-continuous-curvature-path-planning",
+          title: 'Continuous-Curvature Path Planning',
+          description: "Bézier curve-based path generation for autonomous driving in complex environments.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/continuous-curvature-path-planning/";
+            },},{id: "projects-e-corner-module-system-design",
           title: 'E-Corner Module System Design',
           description: "System design and interface development for integrated electric corner modules.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/e-corner-module-system-design/";
-            },},{id: "projects-evasive-collision-avoidance",
-          title: 'Evasive Collision Avoidance',
-          description: "Integrated path generation, tracking control, and vehicle stabilization for evasive maneuvers.",
+            },},{id: "projects-four-wheel-independent-steering-and-driving",
+          title: 'Four-Wheel Independent Steering and Driving',
+          description: "Adaptive-weight optimal control for path tracking with independently steered and driven wheels.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/evasive-collision-avoidance/";
+              window.location.href = "/projects/four-wheel-independent-control/";
             },},{id: "projects-gear-system-design",
           title: 'Gear System Design',
           description: "Gear design, durability analysis, and engineering-tool development for automotive actuation systems.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/gear-system-design/";
+            },},{id: "projects-minimum-risk-maneuver",
+          title: 'Minimum Risk Maneuver',
+          description: "Path tracking and deceleration during an automated driving fallback.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/minimum-risk-maneuver/";
             },},{id: "projects-smart-hitch-assist",
           title: 'Smart Hitch Assist',
           description: "Planning, control, and vehicle integration for automated trailer hitching under perception uncertainty.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/smart-hitch-assist/";
-            },},{id: "projects-supervisory-vehicle-control",
-          title: 'Supervisory Vehicle Control',
-          description: "Integrated chassis control for path tracking and vehicle stability.",
+            },},{id: "projects-supervisory-chassis-control-for-autonomous-driving",
+          title: 'Supervisory Chassis Control for Autonomous Driving',
+          description: "How can a vehicle follow a planned trajectory when grip, speed, or actuator limits change?",
           section: "Projects",handler: () => {
               window.location.href = "/projects/supervisory-vehicle-control/";
             },},{id: "projects-trailer-parking-assist",
@@ -94,6 +104,11 @@ ninja.data = [{
           description: "Multi-stage planning and control for parking a vehicle-trailer combination.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/trailer-parking-assist/";
+            },},{id: "projects-vehicle-sideslip-estimation",
+          title: 'Vehicle Sideslip Estimation',
+          description: "Kalman-filter fusion of kinematic and dynamic estimates with a sliding mode observer.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/vehicle-sideslip-estimation/";
             },},{id: "projects-vehicle-stability-control-assist",
           title: 'Vehicle Stability Control Assist',
           description: "Vehicle-stability support through integrated chassis control and vehicle-state estimation.",
