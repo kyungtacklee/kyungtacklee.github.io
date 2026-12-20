@@ -43,7 +43,11 @@ module Jekyll
     end
 
     def bust_css_cache(file_name)
-      CacheDigester.new(file_name: file_name, directory: 'assets/_sass').digest!
+      # Sass sources are in _sass. Include the entrypoint and configuration
+      # because both affect the generated stylesheet.
+      sources = Dir['_sass/**/*', 'assets/css/**/*', '_config.yml'].select { |path| File.file?(path) }.sort
+      contents = sources.map { |path| path + File.binread(path) }.join
+      [file_name, '?', Digest::MD5.hexdigest(contents)].join
     end
   end
 end
